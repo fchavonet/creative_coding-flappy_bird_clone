@@ -25,13 +25,14 @@ It’s a compact and approachable example, ideal for understanding how a browser
 
 ## File Description
 
-| **FILE**     | **DESCRIPTION**                                                |
-| :----------: | -------------------------------------------------------------- |
-| `assets`     | Contains the resources required for the repository.            |
-| `index.html` | Main HTML structure for the project.                           |
-| `style.css`  | Styles and animations for the project.                         |
-| `script.js`  | Main JavaScript file handling gameplay logic and interactions. |
-| `README.md`  | The README file you are currently reading 😉.                  |
+| **FILE**     | **DESCRIPTION**                                                                      |
+| :----------: | ------------------------------------------------------------------------------------ |
+| `assets`     | Contains the resources required for the repository.                                  |
+| `index.html` | Main HTML structure for the project.                                                 |
+| `style.css`  | Styles and animations for the project.                                               |
+| `script.js`  | Main JavaScript file handling gameplay logic and interactions.                       |
+| `LICENSE`    | Defines the terms and conditions for using, modifying, and distributing the project. |
+| `README.md`  | The README file you are currently reading 😉.                                        |
 
 ## Assets
 
